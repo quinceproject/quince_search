@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="it-IT" datatype="plaintext" original="ModulesQuincesearchAdmin">
+    <body>
+
+      <trans-unit id="quince.search.name">
+        <source>Quince Search</source>
+        <target>Quince Search</target>
+      </trans-unit>
+      <trans-unit id="quince.search.desc">
+        <source>Search with a scope filter and product suggestions. Requires Quince Engine.</source>
+        <target>Ricerca con filtro dell'ambito e suggerimenti di prodotti. Richiede Quince Engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.feature">
+        <source>Quince search</source>
+        <target>Ricerca Quince</target>
+      </trans-unit>
+      <trans-unit id="quince.search.saved">
+        <source>Settings saved.</source>
+        <target>Impostazioni salvate.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.save">
+        <source>Save changes</source>
+        <target>Salva le modifiche</target>
+      </trans-unit>
+      <trans-unit id="quince.search.intro">
+        <source>Where the store lets customers search, and what happens while they type.</source>
+        <target>Dove il negozio permette ai clienti di cercare e che cosa succede mentre scrivono.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes">
+        <source>Search scopes</source>
+        <target>Ambiti di ricerca</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes_desc">
+        <source>The list next to the search field. Leave one scope on and the list disappears. There is nothing to choose from.</source>
+        <target>L'elenco accanto al campo di ricerca. Se lasci attivo un solo ambito, l'elenco scompare: non ci sarebbe nulla da scegliere.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scope">
+        <source>Scope</source>
+        <target>Ambito</target>
+      </trans-unit>
+      <trans-unit id="quince.search.shown">
+        <source>Shown</source>
+        <target>Mostrato</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes_note">
+        <source>Names are what the customer reads, so they can differ from the technical meaning, “By code or SKU” can just as well be called “By part number”.</source>
+        <target>I nomi sono ciò che legge il cliente, quindi possono differire dal significato tecnico: “Per codice o SKU” può anche chiamarsi “Per codice ricambio”.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.everywhere">
+        <source>Everywhere</source>
+        <target>Ovunque</target>
+      </trans-unit>
+      <trans-unit id="quince.search.in_name">
+        <source>In product name</source>
+        <target>Nel nome del prodotto</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_code">
+        <source>By code or SKU</source>
+        <target>Per codice o SKU</target>
+      </trans-unit>
+      <trans-unit id="quince.search.in_category">
+        <source>In category</source>
+        <target>Nella categoria</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_brand">
+        <source>By brand</source>
+        <target>Per marca</target>
+      </trans-unit>
+      <trans-unit id="quince.search.suggest">
+        <source>Suggestions while typing</source>
+        <target>Suggerimenti durante la digitazione</target>
+      </trans-unit>
+      <trans-unit id="quince.search.suggest_on">
+        <source>Suggestions on</source>
+        <target>Suggerimenti attivi</target>
+      </trans-unit>
+      <trans-unit id="quince.search.start_after">
+        <source>Start after</source>
+        <target>Inizia dopo</target>
+      </trans-unit>
+      <trans-unit id="quince.search.start_after_hint">
+        <source>Characters typed before the store starts looking. Below three the store queries the database on almost every keystroke.</source>
+        <target>Caratteri digitati prima che il negozio inizi a cercare. Sotto tre il negozio interroga il database quasi a ogni tasto.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.how_many">
+        <source>How many products</source>
+        <target>Quanti prodotti</target>
+      </trans-unit>
+      <trans-unit id="quince.search.how_many_hint">
+        <source>A longer list covers the page and stops being a shortcut.</source>
+        <target>Un elenco più lungo copre la pagina e smette di essere una scorciatoia.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.add_scope">
+        <source>Add scope</source>
+        <target>Aggiungi un ambito</target>
+      </trans-unit>
+      <trans-unit id="quince.search.remove_scope">
+        <source>Remove scope</source>
+        <target>Rimuovi l'ambito</target>
+      </trans-unit>
+      <trans-unit id="quince.search.where">
+        <source>Where to look</source>
+        <target>Dove cercare</target>
+      </trans-unit>
+      <trans-unit id="quince.search.label_shown">
+        <source>Name shown to customers</source>
+        <target>Nome mostrato ai clienti</target>
+      </trans-unit>
+      <trans-unit id="quince.search.url_key">
+        <source>Key in the address</source>
+        <target>Chiave nell'indirizzo</target>
+      </trans-unit>
+      <trans-unit id="quince.search.url_key_hint">
+        <source>Lets the scope live in a link:</source>
+        <target>Permette di inserire l'ambito in un link:</target>
+      </trans-unit>
+      <trans-unit id="quince.search.which_feature">
+        <source>Which feature</source>
+        <target>Quale caratteristica</target>
+      </trans-unit>
+      <trans-unit id="quince.search.pick_feature">
+        <source>Pick a feature</source>
+        <target>Scegli una caratteristica</target>
+      </trans-unit>
+      <trans-unit id="quince.search.no_features">
+        <source>This store has no product features yet.</source>
+        <target>Questo negozio non ha ancora caratteristiche prodotto.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.no_scopes">
+        <source>No scopes. The search field will look everywhere.</source>
+        <target>Nessun ambito. Il campo di ricerca cercherà ovunque.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_feature">
+        <source>By product feature</source>
+        <target>Per caratteristica del prodotto</target>
+      </trans-unit>
+      <trans-unit id="quince.search.empty_title">
+        <source>Nothing found page</source>
+        <target>Pagina senza risultati</target>
+      </trans-unit>
+      <trans-unit id="quince.search.section_on">
+        <source>Section on</source>
+        <target>Sezione attiva</target>
+      </trans-unit>
+      <trans-unit id="quince.search.hints">
+        <source>Hints for the customer</source>
+        <target>Suggerimenti per il cliente</target>
+      </trans-unit>
+      <trans-unit id="quince.search.hints_hint">
+        <source>One per line. Each line becomes a separate point.</source>
+        <target>Uno per riga. Ogni riga diventa un punto separato.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.check_spelling">
+        <source>Check the spelling</source>
+        <target>Controlla l'ortografia</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_heading">
+        <source>Heading above the categories</source>
+        <target>Titolo sopra le categorie</target>
+      </trans-unit>
+      <trans-unit id="quince.search.popular_cats">
+        <source>Popular categories</source>
+        <target>Categorie popolari</target>
+      </trans-unit>
+      <trans-unit id="quince.search.which_cats">
+        <source>Which categories</source>
+        <target>Quali categorie</target>
+      </trans-unit>
+      <trans-unit id="quince.search.most_popular">
+        <source>Most popular</source>
+        <target>Le più popolari</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_hand">
+        <source>Picked by hand</source>
+        <target>Scelte a mano</target>
+      </trans-unit>
+      <trans-unit id="quince.search.how_many_cats">
+        <source>How many categories</source>
+        <target>Quante categorie</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_as_icons">
+        <source>Category images as icons</source>
+        <target>Immagini delle categorie come icone</target>
+      </trans-unit>
+      <trans-unit id="quince.search.tint">
+        <source>Tint them to a single colour</source>
+        <target>Colorale con un unico colore</target>
+      </trans-unit>
+      <trans-unit id="quince.search.tint_hint">
+        <source>For stores whose category images are line drawings rather than photos.</source>
+        <target>Per i negozi le cui immagini delle categorie sono disegni al tratto e non foto.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_to_show">
+        <source>Categories to show</source>
+        <target>Categorie da mostrare</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_order">
+        <source>Order follows the catalogue, not the order of picking.</source>
+        <target>L'ordine segue il catalogo, non l'ordine di selezione.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.no_cats">
+        <source>This store has no categories yet.</source>
+        <target>Questo negozio non ha ancora categorie.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.characters">
+        <source>characters</source>
+        <target>caratteri</target>
+      </trans-unit>
+      <trans-unit id="quince.search.below_three">
+        <source>Below three the store queries the database on almost every keystroke.</source>
+        <target>Sotto tre il negozio interroga il database quasi a ogni tasto.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.cats_title_hint">
+        <source>Shown above the category tiles.</source>
+        <target>Mostrato sopra i riquadri delle categorie.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.intro3">
+        <source>Set the scopes customers can search in, the suggestions shown while typing and the page they land on when nothing is found.</source>
+        <target>Imposta gli ambiti in cui i clienti possono cercare, i suggerimenti mostrati durante la digitazione e la pagina su cui arrivano quando non viene trovato nulla.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes_desc3">
+        <source>Name each scope and choose which of them appear in the list next to the search field.</source>
+        <target>Dai un nome a ogni ambito e scegli quali compaiono nell'elenco accanto al campo di ricerca.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.empty_desc2">
+        <source>Write the hints and pick the categories shown to a customer who found nothing.</source>
+        <target>Scrivi i suggerimenti e scegli le categorie mostrate a un cliente che non ha trovato nulla.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.suggest_desc2">
+        <source>Set when the store starts looking and how many products it offers under the field.</source>
+        <target>Imposta quando il negozio inizia a cercare e quanti prodotti propone sotto il campo.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.new1">
+        <source>Categories in one row</source>
+        <target>Categorie in una riga</target>
+      </trans-unit>
+      <trans-unit id="quince.search.new2">
+        <source>The rest moves to the next row, centred under the first one.</source>
+        <target>Le altre passano alla riga successiva, centrate sotto la prima.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Token di sicurezza non valido, riprova.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

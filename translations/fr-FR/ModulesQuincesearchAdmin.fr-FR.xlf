@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="fr-FR" datatype="plaintext" original="ModulesQuincesearchAdmin">
+    <body>
+
+      <trans-unit id="quince.search.name">
+        <source>Quince Search</source>
+        <target>Quince Search</target>
+      </trans-unit>
+      <trans-unit id="quince.search.desc">
+        <source>Search with a scope filter and product suggestions. Requires Quince Engine.</source>
+        <target>Recherche avec filtre de portée et suggestions de produits. Nécessite Quince Engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.feature">
+        <source>Quince search</source>
+        <target>Recherche Quince</target>
+      </trans-unit>
+      <trans-unit id="quince.search.saved">
+        <source>Settings saved.</source>
+        <target>Paramètres enregistrés.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.save">
+        <source>Save changes</source>
+        <target>Enregistrer les modifications</target>
+      </trans-unit>
+      <trans-unit id="quince.search.intro">
+        <source>Where the store lets customers search, and what happens while they type.</source>
+        <target>Où la boutique permet aux clients de chercher, et ce qui se passe pendant qu'ils tapent.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes">
+        <source>Search scopes</source>
+        <target>Portées de recherche</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes_desc">
+        <source>The list next to the search field. Leave one scope on and the list disappears. There is nothing to choose from.</source>
+        <target>La liste à côté du champ de recherche. S'il ne reste qu'une portée activée, la liste disparaît : il n'y a rien à choisir.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scope">
+        <source>Scope</source>
+        <target>Portée</target>
+      </trans-unit>
+      <trans-unit id="quince.search.shown">
+        <source>Shown</source>
+        <target>Affichée</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes_note">
+        <source>Names are what the customer reads, so they can differ from the technical meaning, “By code or SKU” can just as well be called “By part number”.</source>
+        <target>Les noms sont ce que lit le client, ils peuvent donc différer du sens technique : « Par code ou référence » peut tout aussi bien s'appeler « Par numéro de pièce ».</target>
+      </trans-unit>
+      <trans-unit id="quince.search.everywhere">
+        <source>Everywhere</source>
+        <target>Partout</target>
+      </trans-unit>
+      <trans-unit id="quince.search.in_name">
+        <source>In product name</source>
+        <target>Dans le nom du produit</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_code">
+        <source>By code or SKU</source>
+        <target>Par code ou référence</target>
+      </trans-unit>
+      <trans-unit id="quince.search.in_category">
+        <source>In category</source>
+        <target>Dans la catégorie</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_brand">
+        <source>By brand</source>
+        <target>Par marque</target>
+      </trans-unit>
+      <trans-unit id="quince.search.suggest">
+        <source>Suggestions while typing</source>
+        <target>Suggestions pendant la saisie</target>
+      </trans-unit>
+      <trans-unit id="quince.search.suggest_on">
+        <source>Suggestions on</source>
+        <target>Suggestions activées</target>
+      </trans-unit>
+      <trans-unit id="quince.search.start_after">
+        <source>Start after</source>
+        <target>Commencer après</target>
+      </trans-unit>
+      <trans-unit id="quince.search.start_after_hint">
+        <source>Characters typed before the store starts looking. Below three the store queries the database on almost every keystroke.</source>
+        <target>Nombre de caractères saisis avant que la boutique commence à chercher. En dessous de trois, la boutique interroge la base de données à presque chaque frappe.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.how_many">
+        <source>How many products</source>
+        <target>Nombre de produits</target>
+      </trans-unit>
+      <trans-unit id="quince.search.how_many_hint">
+        <source>A longer list covers the page and stops being a shortcut.</source>
+        <target>Une liste plus longue recouvre la page et cesse d'être un raccourci.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.add_scope">
+        <source>Add scope</source>
+        <target>Ajouter une portée</target>
+      </trans-unit>
+      <trans-unit id="quince.search.remove_scope">
+        <source>Remove scope</source>
+        <target>Supprimer la portée</target>
+      </trans-unit>
+      <trans-unit id="quince.search.where">
+        <source>Where to look</source>
+        <target>Où chercher</target>
+      </trans-unit>
+      <trans-unit id="quince.search.label_shown">
+        <source>Name shown to customers</source>
+        <target>Nom affiché aux clients</target>
+      </trans-unit>
+      <trans-unit id="quince.search.url_key">
+        <source>Key in the address</source>
+        <target>Clé dans l'adresse</target>
+      </trans-unit>
+      <trans-unit id="quince.search.url_key_hint">
+        <source>Lets the scope live in a link:</source>
+        <target>Permet d'inclure la portée dans un lien :</target>
+      </trans-unit>
+      <trans-unit id="quince.search.which_feature">
+        <source>Which feature</source>
+        <target>Quelle caractéristique</target>
+      </trans-unit>
+      <trans-unit id="quince.search.pick_feature">
+        <source>Pick a feature</source>
+        <target>Choisir une caractéristique</target>
+      </trans-unit>
+      <trans-unit id="quince.search.no_features">
+        <source>This store has no product features yet.</source>
+        <target>Cette boutique n'a pas encore de caractéristiques produit.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.no_scopes">
+        <source>No scopes. The search field will look everywhere.</source>
+        <target>Aucune portée. Le champ de recherche cherchera partout.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_feature">
+        <source>By product feature</source>
+        <target>Par caractéristique produit</target>
+      </trans-unit>
+      <trans-unit id="quince.search.empty_title">
+        <source>Nothing found page</source>
+        <target>Page « Aucun résultat »</target>
+      </trans-unit>
+      <trans-unit id="quince.search.section_on">
+        <source>Section on</source>
+        <target>Section activée</target>
+      </trans-unit>
+      <trans-unit id="quince.search.hints">
+        <source>Hints for the customer</source>
+        <target>Conseils pour le client</target>
+      </trans-unit>
+      <trans-unit id="quince.search.hints_hint">
+        <source>One per line. Each line becomes a separate point.</source>
+        <target>Un par ligne. Chaque ligne devient un point distinct.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.check_spelling">
+        <source>Check the spelling</source>
+        <target>Vérifiez l'orthographe</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_heading">
+        <source>Heading above the categories</source>
+        <target>Titre au-dessus des catégories</target>
+      </trans-unit>
+      <trans-unit id="quince.search.popular_cats">
+        <source>Popular categories</source>
+        <target>Catégories populaires</target>
+      </trans-unit>
+      <trans-unit id="quince.search.which_cats">
+        <source>Which categories</source>
+        <target>Quelles catégories</target>
+      </trans-unit>
+      <trans-unit id="quince.search.most_popular">
+        <source>Most popular</source>
+        <target>Les plus populaires</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_hand">
+        <source>Picked by hand</source>
+        <target>Choisies à la main</target>
+      </trans-unit>
+      <trans-unit id="quince.search.how_many_cats">
+        <source>How many categories</source>
+        <target>Nombre de catégories</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_as_icons">
+        <source>Category images as icons</source>
+        <target>Images de catégories en guise d'icônes</target>
+      </trans-unit>
+      <trans-unit id="quince.search.tint">
+        <source>Tint them to a single colour</source>
+        <target>Les teinter d'une seule couleur</target>
+      </trans-unit>
+      <trans-unit id="quince.search.tint_hint">
+        <source>For stores whose category images are line drawings rather than photos.</source>
+        <target>Pour les boutiques dont les images de catégories sont des dessins au trait plutôt que des photos.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_to_show">
+        <source>Categories to show</source>
+        <target>Catégories à afficher</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_order">
+        <source>Order follows the catalogue, not the order of picking.</source>
+        <target>L'ordre suit celui du catalogue, pas l'ordre de sélection.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.no_cats">
+        <source>This store has no categories yet.</source>
+        <target>Cette boutique n'a pas encore de catégories.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.characters">
+        <source>characters</source>
+        <target>caractères</target>
+      </trans-unit>
+      <trans-unit id="quince.search.below_three">
+        <source>Below three the store queries the database on almost every keystroke.</source>
+        <target>En dessous de trois, la boutique interroge la base de données à presque chaque frappe.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.cats_title_hint">
+        <source>Shown above the category tiles.</source>
+        <target>Affiché au-dessus des vignettes de catégories.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.intro3">
+        <source>Set the scopes customers can search in, the suggestions shown while typing and the page they land on when nothing is found.</source>
+        <target>Définissez les portées dans lesquelles les clients peuvent chercher, les suggestions affichées pendant la saisie et la page sur laquelle ils arrivent quand rien n'est trouvé.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes_desc3">
+        <source>Name each scope and choose which of them appear in the list next to the search field.</source>
+        <target>Nommez chaque portée et choisissez celles qui apparaissent dans la liste à côté du champ de recherche.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.empty_desc2">
+        <source>Write the hints and pick the categories shown to a customer who found nothing.</source>
+        <target>Rédigez les conseils et choisissez les catégories affichées au client qui n'a rien trouvé.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.suggest_desc2">
+        <source>Set when the store starts looking and how many products it offers under the field.</source>
+        <target>Définissez quand la boutique commence à chercher et combien de produits elle propose sous le champ.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.new1">
+        <source>Categories in one row</source>
+        <target>Catégories sur une rangée</target>
+      </trans-unit>
+      <trans-unit id="quince.search.new2">
+        <source>The rest moves to the next row, centred under the first one.</source>
+        <target>Les autres passent à la rangée suivante, centrées sous la première.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Jeton de sécurité non valide, veuillez réessayer.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -4,6 +4,13 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.7] - 2026-12-10
+
+### Added
+
+- **Translations in nine languages**: French, Spanish, Italian, German, Czech, Portuguese
+  (Portugal), Ukrainian, Lithuanian and Slovak, in `translations/<locale>/`.
+
 ## [0.1.6] - 2026-11-16
 
 ### Changed

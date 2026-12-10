@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="sk-SK" datatype="plaintext" original="ModulesQuincesearchAdmin">
+    <body>
+
+      <trans-unit id="quince.search.name">
+        <source>Quince Search</source>
+        <target>Quince Search</target>
+      </trans-unit>
+      <trans-unit id="quince.search.desc">
+        <source>Search with a scope filter and product suggestions. Requires Quince Engine.</source>
+        <target>Vyhľadávanie s filtrom rozsahu a návrhmi produktov. Vyžaduje modul Quince Engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.feature">
+        <source>Quince search</source>
+        <target>Vyhľadávanie Quince</target>
+      </trans-unit>
+      <trans-unit id="quince.search.saved">
+        <source>Settings saved.</source>
+        <target>Nastavenia boli uložené.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.save">
+        <source>Save changes</source>
+        <target>Uložiť zmeny</target>
+      </trans-unit>
+      <trans-unit id="quince.search.intro">
+        <source>Where the store lets customers search, and what happens while they type.</source>
+        <target>Kde obchod umožňuje zákazníkom vyhľadávať a čo sa deje, kým píšu.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes">
+        <source>Search scopes</source>
+        <target>Rozsahy vyhľadávania</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes_desc">
+        <source>The list next to the search field. Leave one scope on and the list disappears. There is nothing to choose from.</source>
+        <target>Zoznam vedľa vyhľadávacieho poľa. Ak necháte zapnutý jeden rozsah, zoznam zmizne. Nie je z čoho vyberať.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scope">
+        <source>Scope</source>
+        <target>Rozsah</target>
+      </trans-unit>
+      <trans-unit id="quince.search.shown">
+        <source>Shown</source>
+        <target>Zobrazené</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes_note">
+        <source>Names are what the customer reads, so they can differ from the technical meaning, “By code or SKU” can just as well be called “By part number”.</source>
+        <target>Názvy sú to, čo číta zákazník, takže sa môžu líšiť od technického významu, „Podľa kódu alebo SKU“ sa pokojne môže volať „Podľa katalógového čísla“.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.everywhere">
+        <source>Everywhere</source>
+        <target>Všade</target>
+      </trans-unit>
+      <trans-unit id="quince.search.in_name">
+        <source>In product name</source>
+        <target>V názve produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_code">
+        <source>By code or SKU</source>
+        <target>Podľa kódu alebo SKU</target>
+      </trans-unit>
+      <trans-unit id="quince.search.in_category">
+        <source>In category</source>
+        <target>V kategórii</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_brand">
+        <source>By brand</source>
+        <target>Podľa značky</target>
+      </trans-unit>
+      <trans-unit id="quince.search.suggest">
+        <source>Suggestions while typing</source>
+        <target>Návrhy počas písania</target>
+      </trans-unit>
+      <trans-unit id="quince.search.suggest_on">
+        <source>Suggestions on</source>
+        <target>Návrhy zapnuté</target>
+      </trans-unit>
+      <trans-unit id="quince.search.start_after">
+        <source>Start after</source>
+        <target>Začať po</target>
+      </trans-unit>
+      <trans-unit id="quince.search.start_after_hint">
+        <source>Characters typed before the store starts looking. Below three the store queries the database on almost every keystroke.</source>
+        <target>Počet znakov napísaných predtým, ako obchod začne hľadať. Pri menej ako troch sa obchod pýta databázy takmer pri každom stlačení klávesu.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.how_many">
+        <source>How many products</source>
+        <target>Počet produktov</target>
+      </trans-unit>
+      <trans-unit id="quince.search.how_many_hint">
+        <source>A longer list covers the page and stops being a shortcut.</source>
+        <target>Dlhší zoznam zakryje stránku a prestane byť skratkou.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.add_scope">
+        <source>Add scope</source>
+        <target>Pridať rozsah</target>
+      </trans-unit>
+      <trans-unit id="quince.search.remove_scope">
+        <source>Remove scope</source>
+        <target>Odstrániť rozsah</target>
+      </trans-unit>
+      <trans-unit id="quince.search.where">
+        <source>Where to look</source>
+        <target>Kde hľadať</target>
+      </trans-unit>
+      <trans-unit id="quince.search.label_shown">
+        <source>Name shown to customers</source>
+        <target>Názov zobrazený zákazníkom</target>
+      </trans-unit>
+      <trans-unit id="quince.search.url_key">
+        <source>Key in the address</source>
+        <target>Kľúč v adrese</target>
+      </trans-unit>
+      <trans-unit id="quince.search.url_key_hint">
+        <source>Lets the scope live in a link:</source>
+        <target>Umožní, aby bol rozsah súčasťou odkazu:</target>
+      </trans-unit>
+      <trans-unit id="quince.search.which_feature">
+        <source>Which feature</source>
+        <target>Ktorá vlastnosť</target>
+      </trans-unit>
+      <trans-unit id="quince.search.pick_feature">
+        <source>Pick a feature</source>
+        <target>Vyberte vlastnosť</target>
+      </trans-unit>
+      <trans-unit id="quince.search.no_features">
+        <source>This store has no product features yet.</source>
+        <target>Tento obchod zatiaľ nemá žiadne vlastnosti produktov.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.no_scopes">
+        <source>No scopes. The search field will look everywhere.</source>
+        <target>Žiadne rozsahy. Vyhľadávacie pole bude hľadať všade.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_feature">
+        <source>By product feature</source>
+        <target>Podľa vlastnosti produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.search.empty_title">
+        <source>Nothing found page</source>
+        <target>Stránka „Nič sa nenašlo“</target>
+      </trans-unit>
+      <trans-unit id="quince.search.section_on">
+        <source>Section on</source>
+        <target>Sekcia zapnutá</target>
+      </trans-unit>
+      <trans-unit id="quince.search.hints">
+        <source>Hints for the customer</source>
+        <target>Tipy pre zákazníka</target>
+      </trans-unit>
+      <trans-unit id="quince.search.hints_hint">
+        <source>One per line. Each line becomes a separate point.</source>
+        <target>Jeden na riadok. Každý riadok bude samostatný bod.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.check_spelling">
+        <source>Check the spelling</source>
+        <target>Skontrolujte pravopis</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_heading">
+        <source>Heading above the categories</source>
+        <target>Nadpis nad kategóriami</target>
+      </trans-unit>
+      <trans-unit id="quince.search.popular_cats">
+        <source>Popular categories</source>
+        <target>Obľúbené kategórie</target>
+      </trans-unit>
+      <trans-unit id="quince.search.which_cats">
+        <source>Which categories</source>
+        <target>Ktoré kategórie</target>
+      </trans-unit>
+      <trans-unit id="quince.search.most_popular">
+        <source>Most popular</source>
+        <target>Najobľúbenejšie</target>
+      </trans-unit>
+      <trans-unit id="quince.search.by_hand">
+        <source>Picked by hand</source>
+        <target>Vybrané ručne</target>
+      </trans-unit>
+      <trans-unit id="quince.search.how_many_cats">
+        <source>How many categories</source>
+        <target>Počet kategórií</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_as_icons">
+        <source>Category images as icons</source>
+        <target>Obrázky kategórií ako ikony</target>
+      </trans-unit>
+      <trans-unit id="quince.search.tint">
+        <source>Tint them to a single colour</source>
+        <target>Zafarbiť ich jednou farbou</target>
+      </trans-unit>
+      <trans-unit id="quince.search.tint_hint">
+        <source>For stores whose category images are line drawings rather than photos.</source>
+        <target>Pre obchody, ktorých obrázky kategórií sú kresby, nie fotografie.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_to_show">
+        <source>Categories to show</source>
+        <target>Zobrazené kategórie</target>
+      </trans-unit>
+      <trans-unit id="quince.search.cats_order">
+        <source>Order follows the catalogue, not the order of picking.</source>
+        <target>Poradie sa riadi katalógom, nie poradím výberu.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.no_cats">
+        <source>This store has no categories yet.</source>
+        <target>Tento obchod zatiaľ nemá žiadne kategórie.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.characters">
+        <source>characters</source>
+        <target>znakov</target>
+      </trans-unit>
+      <trans-unit id="quince.search.below_three">
+        <source>Below three the store queries the database on almost every keystroke.</source>
+        <target>Pri menej ako troch sa obchod pýta databázy takmer pri každom stlačení klávesu.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.cats_title_hint">
+        <source>Shown above the category tiles.</source>
+        <target>Zobrazuje sa nad dlaždicami kategórií.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.intro3">
+        <source>Set the scopes customers can search in, the suggestions shown while typing and the page they land on when nothing is found.</source>
+        <target>Nastavte rozsahy, v ktorých môžu zákazníci vyhľadávať, návrhy zobrazené počas písania a stránku, na ktorú sa dostanú, keď sa nič nenájde.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.scopes_desc3">
+        <source>Name each scope and choose which of them appear in the list next to the search field.</source>
+        <target>Pomenujte každý rozsah a vyberte, ktoré z nich sa zobrazia v zozname vedľa vyhľadávacieho poľa.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.empty_desc2">
+        <source>Write the hints and pick the categories shown to a customer who found nothing.</source>
+        <target>Napíšte tipy a vyberte kategórie, ktoré sa zobrazia zákazníkovi, ktorý nič nenašiel.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.suggest_desc2">
+        <source>Set when the store starts looking and how many products it offers under the field.</source>
+        <target>Nastavte, kedy obchod začne hľadať a koľko produktov ponúkne pod poľom.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.search.new1">
+        <source>Categories in one row</source>
+        <target>Kategórie v jednom rade</target>
+      </trans-unit>
+      <trans-unit id="quince.search.new2">
+        <source>The rest moves to the next row, centred under the first one.</source>
+        <target>Zvyšok sa presunie do ďalšieho radu, vycentrovaný pod prvým.</target>
+      </trans-unit>
+      <trans-unit id="quince.search.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Neplatný bezpečnostný token, skúste to znova.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

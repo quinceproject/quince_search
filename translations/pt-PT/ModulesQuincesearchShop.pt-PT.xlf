@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="pt-PT" datatype="plaintext" original="ModulesQuincesearchShop">
+    <body>
+
+      <!-- Nazwy zakresów wyszukiwania, kiedy sklep nie wpisał własnych -->
+      <trans-unit id="quince.search.zakres.wszedzie">
+        <source>Everywhere</source>
+        <target>Em todo o lado</target>
+      </trans-unit>
+      <trans-unit id="quince.search.zakres.nazwa">
+        <source>In product name</source>
+        <target>No nome do produto</target>
+      </trans-unit>
+      <trans-unit id="quince.search.zakres.kod">
+        <source>By code or SKU</source>
+        <target>Por código ou SKU</target>
+      </trans-unit>
+      <trans-unit id="quince.search.zakres.kategoria">
+        <source>In category</source>
+        <target>Na categoria</target>
+      </trans-unit>
+      <trans-unit id="quince.search.zakres.marka">
+        <source>By brand</source>
+        <target>Por marca</target>
+      </trans-unit>
+      <trans-unit id="quince.search.zakres.cecha">
+        <source>By product feature</source>
+        <target>Por característica do produto</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
