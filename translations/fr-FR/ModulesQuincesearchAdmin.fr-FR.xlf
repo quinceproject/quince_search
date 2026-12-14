@@ -11,6 +11,10 @@
         <source>Search with a scope filter and product suggestions. Requires Quince Engine.</source>
         <target>Recherche avec filtre de portée et suggestions de produits. Nécessite Quince Engine.</target>
       </trans-unit>
+      <trans-unit id="quince.search.tab">
+        <source>Search</source>
+        <target>Recherche</target>
+      </trans-unit>
       <trans-unit id="quince.search.feature">
         <source>Quince search</source>
         <target>Recherche Quince</target>

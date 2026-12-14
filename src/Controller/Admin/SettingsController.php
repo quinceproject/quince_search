@@ -43,7 +43,12 @@ class SettingsController extends QuinceController
         return $this->renderPanel('@Modules/quince_search/views/templates/admin/settings.html.twig', [
             'settings' => $this->settings->all(),
             'scopes' => $this->settings->scopes(),
-            'typeLabels' => $this->settings->typeLabels(),
+            // Nazwy typów jadą też do skryptu (podtytuł wiersza, podpowiedź
+            // w polu nazwy), gdzie filtr trans nie działa, więc tłumaczymy je tutaj.
+            'typeLabels' => array_map(
+                fn (string $label): string => $this->trans($label, 'Modules.Quincesearch.Admin'),
+                $this->settings->typeLabels()
+            ),
             'typesWithTarget' => SearchSettings::TYPES_WITH_TARGET,
             'features' => $this->features($idLang),
             'emptyState' => $this->settings->emptyState(),
@@ -53,7 +58,7 @@ class SettingsController extends QuinceController
             ],
             'categories' => $this->categories($idLang),
             'languages' => $this->languages(),
-            'layoutTitle' => 'Search',
+            'layoutTitle' => $this->trans('Search', 'Modules.Quincesearch.Admin'),
             'quinceRoute' => 'quince_search_settings',
         ]);
     }

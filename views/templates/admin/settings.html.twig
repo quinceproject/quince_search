@@ -92,7 +92,7 @@
                                         <select class="qc-field-base qc-select qc-focusable"
                                                 :name="'scope[' + index + '][type]'" x-model="scope.type">
                                             {% for type, label in typeLabels %}
-                                                <option value="{{ type }}">{{ label|trans }}</option>
+                                                <option value="{{ type }}">{{ label }}</option>
                                             {% endfor %}
                                         </select>
                                         {{ icons.icon('chevronDown', 14, 'qc-select-chevron') }}
@@ -298,7 +298,10 @@
    zmienia nazwy pól (`scope[0]`, `scope[1]`…) i zapis dostaje właściwy porządek
    bez osobnego pola z pozycją. */
 function quinceScopes() {
-    const LANGUAGES = {{ languages|map(l => {id: l.id_lang, name: l.name, iso: l.iso_code|upper})|json_encode|raw }};
+    const LANGUAGES = {{ languages|map(l => {id: l.id_lang, name: l.name, iso: l.iso_code|upper, default: l.default, employee: l.employee})|json_encode|raw }};
+    // Wiersz otwiera się na języku zalogowanego pracownika, potem na języku
+    // sklepu, a dopiero na końcu na pierwszym z listy.
+    const START_LANG = (LANGUAGES.find(l => l.employee) || LANGUAGES.find(l => l.default) || LANGUAGES[0]).id;
     const TYPE_LABELS = {{ typeLabels|json_encode|raw }};
     const SAVED = {{ scopes|json_encode|raw }};
 
@@ -312,7 +315,7 @@ function quinceScopes() {
         labels: Object.assign({}, scope.labels || {}),
         enabled: scope.enabled !== false,
         open: false,
-        lang: LANGUAGES[0].id,
+        lang: START_LANG,
         langOpen: false,
     });
 

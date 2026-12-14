@@ -135,7 +135,11 @@ final class SearchSettings
                 'key' => $scope['key'],
                 'type' => $scope['type'],
                 'target' => $scope['target'],
-                'label' => $this->translate($scope['labels'], $idLang, $this->defaultLabel($scope['type'])),
+                // Tylko nazwa wpisana dla tego języka, inaczej przetłumaczona domyślna.
+                // Nazwa z innego języka byłaby na tej stronie gorsza od domyślnej.
+                'label' => isset($scope['labels'][$idLang]) && trim((string) $scope['labels'][$idLang]) !== ''
+                    ? (string) $scope['labels'][$idLang]
+                    : $this->defaultLabel($scope['type']),
             ];
         }
 
@@ -366,19 +370,14 @@ final class SearchSettings
         return $out;
     }
 
-    /** @param array<int,string> $values */
+    /**
+     * Treść w danym języku, inaczej $fallback. Bez sięgania po inny język:
+     * wskazówki wpisane po polsku nie mogą trafić na stronę w innym języku.
+     *
+     * @param array<int,string> $values
+     */
     private function translate(array $values, int $idLang, string $fallback): string
     {
-        if (isset($values[$idLang]) && trim($values[$idLang]) !== '') {
-            return $values[$idLang];
-        }
-
-        foreach ($values as $value) {
-            if (trim((string) $value) !== '') {
-                return (string) $value;
-            }
-        }
-
-        return $fallback;
+        return isset($values[$idLang]) && trim((string) $values[$idLang]) !== '' ? (string) $values[$idLang] : $fallback;
     }
 }

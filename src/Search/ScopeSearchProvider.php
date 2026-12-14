@@ -156,16 +156,16 @@ final class ScopeSearchProvider implements ProductSearchProviderInterface
 
         return [
             (new SortOrder('product', 'name', 'asc'))->setLabel(
-                $t->trans('Name, A to Z', [], 'Shop.Theme.Global')
+                $t->trans('Name, A to Z', [], 'Shop.Theme.Catalog')
             ),
             (new SortOrder('product', 'name', 'desc'))->setLabel(
-                $t->trans('Name, Z to A', [], 'Shop.Theme.Global')
+                $t->trans('Name, Z to A', [], 'Shop.Theme.Catalog')
             ),
             (new SortOrder('product', 'price', 'asc'))->setLabel(
-                $t->trans('Price, low to high', [], 'Shop.Theme.Global')
+                $t->trans('Price, low to high', [], 'Shop.Theme.Catalog')
             ),
             (new SortOrder('product', 'price', 'desc'))->setLabel(
-                $t->trans('Price, high to low', [], 'Shop.Theme.Global')
+                $t->trans('Price, high to low', [], 'Shop.Theme.Catalog')
             ),
         ];
     }

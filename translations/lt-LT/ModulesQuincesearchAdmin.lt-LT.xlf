@@ -11,6 +11,10 @@
         <source>Search with a scope filter and product suggestions. Requires Quince Engine.</source>
         <target>Paieška su srities pasirinkimu ir produktų pasiūlymais. Reikalingas Quince Engine modulis.</target>
       </trans-unit>
+      <trans-unit id="quince.search.tab">
+        <source>Search</source>
+        <target>Paieška</target>
+      </trans-unit>
       <trans-unit id="quince.search.feature">
         <source>Quince search</source>
         <target>Quince paieška</target>
